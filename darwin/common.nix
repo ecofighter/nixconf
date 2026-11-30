@@ -26,6 +26,7 @@
       "claude"
       "discord"
       "adobe-acrobat-reader"
+      "zoom"
       "anthropics/tap/ant"
     ];
   };

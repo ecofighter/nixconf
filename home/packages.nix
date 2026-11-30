@@ -47,7 +47,6 @@
     ++ lib.optionals stdenv.hostPlatform.isDarwin [
       container
       pympress
-      zoom-us
       _1password-cli
     ];
 }
