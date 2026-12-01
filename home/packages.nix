@@ -37,6 +37,7 @@
       python3
       texliveFull
       texlab
+      daemonize
       azure-cli
       google-cloud-sdk
       kubectl
