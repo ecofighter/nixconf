@@ -38,6 +38,7 @@
       texliveFull
       texlab
       azure-cli
+      google-cloud-sdk
       kubectl
     ]
     ++ lib.optionals stdenv.hostPlatform.isLinux [
