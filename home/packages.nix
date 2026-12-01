@@ -37,6 +37,7 @@
       python3
       texliveFull
       texlab
+      kubectl
     ]
     ++ lib.optionals stdenv.hostPlatform.isLinux [
       wl-clipboard
