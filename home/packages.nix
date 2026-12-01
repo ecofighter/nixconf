@@ -37,6 +37,7 @@
       python3
       texliveFull
       texlab
+      azure-cli
       kubectl
     ]
     ++ lib.optionals stdenv.hostPlatform.isLinux [
