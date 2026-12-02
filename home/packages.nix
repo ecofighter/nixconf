@@ -38,8 +38,7 @@
       texliveFull
       texlab
       daemonize
-      azure-cli
-      azure-cli-extensions.ssh
+      (azure-cli.withExtensions [ azure-cli.extensions.ssh ])
       google-cloud-sdk
       kubectl
     ]
