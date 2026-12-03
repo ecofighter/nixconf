@@ -24,6 +24,7 @@
       "jabref"
       "1password"
       "claude"
+      "chatgpt"
       "discord"
       "adobe-acrobat-reader"
       "zoom"
