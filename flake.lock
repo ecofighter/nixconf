@@ -20,11 +20,11 @@
     "emacs-conf": {
       "flake": false,
       "locked": {
-        "lastModified": 1796607494,
-        "narHash": "sha256-MKFwUKlQCF0xvw46WqFFdoEGas6t7Yn1yHuH5nEpQvk=",
+        "lastModified": 1796608359,
+        "narHash": "sha256-2gPfdAmnmw4PVa2flDbSlZPLoCfytDzbI3/Jy8E2AdE=",
         "owner": "ecofighter",
         "repo": ".emacs.d",
-        "rev": "5d9e51829dc59430df5455d93b2ef8909dddcfd9",
+        "rev": "5f71feadc7ef700080dac0d666c5c855815b02f9",
         "type": "github"
       },
       "original": {
